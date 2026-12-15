@@ -1,0 +1,16 @@
+# Shopify App Configuration — FlatRate B2B Wholesale & Net-Terms
+name = "FlatRate B2B Wholesale"
+client_id = "REPLACE_WITH_PARTNER_CLIENT_ID"
+application_url = "https://rikester.github.io/flatrate-b2b-wholesale/"
+embedded = true
+
+[access_scopes]
+scopes = "read_customers,read_products,write_draft_orders,write_discounts"
+
+[auth]
+redirect_urls = [
+  "https://rikester.github.io/flatrate-b2b-wholesale/auth/callback"
+]
+
+[webhooks]
+api_version = "2026-10"

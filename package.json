@@ -1,0 +1,10 @@
+{
+  "name": "flatrate-b2b-wholesale",
+  "version": "1.0.0",
+  "description": "Flat-rate $49/mo native Shopify Functions B2B wholesale pricing, MOQ, and Net-Terms engine (zero variant duplication, zero theme injection).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
